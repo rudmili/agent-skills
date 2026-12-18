@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "git-atomic-commit": {
+      "commit": "9eb06732851632c8aeddca48f05edc163eba4f27",
+      "computedHash": "f3a8c2258728ca1eae1d05eeef424ed1a95ab78debcaeb8f7fa07a000113f365",
+      "skillPath": "skills/git-atomic-commit/SKILL.md",
+      "source": "rudmili/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
